@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-08T23:33:03.329Z",
+ "generatedAt": "2026-11-15T23:53:29.785Z",
  "source": "TDX 運輸資料流通服務 https://tdx.transportdata.tw/ ＋ 臺北市公車動態資訊系統公開檔",
  "systems": {
   "TRTC": {
@@ -108,19 +108,19 @@
   "THSR": {
    "Station": 12,
    "Shape": 1,
-   "Trains": 226
+   "Trains": 223
   }
  },
  "bus": {
   "TPE": {
-   "routes": 800,
+   "routes": 801,
    "stops": 28826,
-   "shapes": 1028,
+   "shapes": 1030,
    "files": 416
   },
   "NTPC": {
-   "routes": 1109,
-   "stops": 33319,
+   "routes": 1115,
+   "stops": 33320,
    "shapes": 1322,
    "files": 637
   },
