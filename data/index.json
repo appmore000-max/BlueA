@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T00:41:58.194Z",
+ "generatedAt": "2026-11-30T01:52:21.689Z",
  "source": "TDX 運輸資料流通服務 https://tdx.transportdata.tw/ ＋ 臺北市公車動態資訊系統公開檔",
  "systems": {
   "TRTC": {
@@ -120,7 +120,7 @@
   },
   "NTPC": {
    "routes": 1115,
-   "stops": 33313,
+   "stops": 33317,
    "shapes": 1323,
    "files": 637
   },
@@ -128,7 +128,7 @@
    "source": "tdx",
    "routes": 766,
    "stops": 766,
-   "shapes": 771,
+   "shapes": 773,
    "files": 395
   }
  }
